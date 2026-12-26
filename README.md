@@ -1,5 +1,7 @@
 # Claude Agent Team: a conductor and 18 sub-agents for Claude Code
 
+![One conductor, a team of agents](docs/cover.png)
+
 [Русская версия](README.ru.md)
 
 A multi-agent setup for Claude Code. One main Claude (the "conductor") gets a task, splits it, hands the pieces to specialist sub-agents, sends the important results through a separate checker, and returns one assembled answer.
